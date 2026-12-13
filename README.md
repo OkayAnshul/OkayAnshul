@@ -204,11 +204,11 @@ a phone before it's genuinely too small for the problem.
 ### What I've been committing lately
 
 <!--RECENT_COMMITS:START-->
-- **[chubb-b3](https://github.com/OkayAnshul/chubb-b3/commit/2b9ecc0cb160fe17706e0d4322ae75f567259aac)** — feature updated balance _· 10 days ago_
-- **[chubb-b3](https://github.com/OkayAnshul/chubb-b3/commit/d0d2eb9a9d24c4c26de90511ef800dd20512e88a)** — feature account merged _· 10 days ago_
-- **[chubb-b3](https://github.com/OkayAnshul/chubb-b3/commit/29b69197eab7100609cbcae0be019ac468c9235f)** — Add transaction files _· 10 days ago_
-- **[chubb-b3](https://github.com/OkayAnshul/chubb-b3/commit/24d09ca3b503f238118f696f9990cb60270a2523)** — Add account files _· 10 days ago_
-- **[chubb-b3](https://github.com/OkayAnshul/chubb-b3/commit/8289ab4e2d2b0ae6510c1c3710bccd02b4615f56)** — File in dev branch _· 10 days ago_
+- **[Chubb-de-Anshul](https://github.com/OkayAnshul/Chubb-de-Anshul/commit/5cb36cf45f4c9086ce1e4fb30d54012341d5bda0)** — day 5 ecommerce and movielens _· today_
+- **[Chubb-de-Anshul](https://github.com/OkayAnshul/Chubb-de-Anshul/commit/a42179035cfc32604cd254e46efd4720a7733120)** — day 10 generators _· today_
+- **[Chubb-de-Anshul](https://github.com/OkayAnshul/Chubb-de-Anshul/commit/0fae522cc081383c06bd8167143695518a324970)** — day 4 movielens files _· today_
+- **[Chubb-de-Anshul](https://github.com/OkayAnshul/Chubb-de-Anshul/commit/89eedb116f22cf1ed1c8bf1d0ca6e044e53db919)** — day 3 collections, logs and oop _· today_
+- **[Chubb-de-Anshul](https://github.com/OkayAnshul/Chubb-de-Anshul/commit/890384a78c06a4c963ed4119e19501ea3c30238e)** — day 2 exercise _· today_
 <!--RECENT_COMMITS:END-->
 
 ---
